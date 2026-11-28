@@ -1,0 +1,131 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+header {
+    background-color: #56358c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input,
+select,
+textarea {
+    font: inherit;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 15px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+input[type="submit"] {
+    background-color: #56358c;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+}
+
+@media screen and (min-width: 640px) {
+    main {
+        margin: 40px auto;
+        padding: 30px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}
+
+.classificacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+.classificacao label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.classificacao input {
+    width: 22px;
+    height: 22px;
+}
+
+fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+fieldset label {
+    display: inline;
+}
+
+fieldset input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+input[type="submit"]:hover {
+    background-color: #422568;
+}
+
+input[type="submit"] {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.opcional {
+    color: blue;
+    font-size: 0.85em;
+    font-weight: normal;
+}
+
+footer {
+   
+    max-width: 600px;
+    margin: 0 auto 20px;
+    background-color: #56358c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}

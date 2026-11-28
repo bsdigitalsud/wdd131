@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulário de avaliação de produtos.">
+    <title>Formulário de Avaliação de Produto</title>
+    <link rel="stylesheet" href="estilos/formulario.css">
+    <script src="scripts/formulario.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Avaliação do Produto</h1>
+    </header>
+    <main>
+        <form method="get" action="avaliacao.html">
+            <label for="produto">Nome do Produto</label>
+
+            <select id="produto" name="produto" required>
+                <option value="" disabled selected>Selecione um Produto...</option>
+
+            </select>
+            <label>Classificação Geral</label>
+            <div class="classificacao">
+
+                <label>
+                    <span>☆</span>
+                    <input type="radio" id="estrela1" name="classificacao" value="1" required>
+                </label>
+
+                <label>
+                    <span>☆☆</span>
+                    <input type="radio" id="estrela2" name="classificacao" value="2">
+                </label>
+
+                <label>
+                    <span>☆☆☆</span>
+                    <input type="radio" id="estrela3" name="classificacao" value="3">
+                </label>
+
+                <label>
+                    <span>☆☆☆☆</span>
+                    <input type="radio" id="estrela4" name="classificacao" value="4">
+                </label>
+
+                <label>
+                    <span>☆☆☆☆☆</span>
+                    <input type="radio" id="estrela5" name="classificacao" value="5">
+                </label>
+            </div>  
+            <label for="dataInstalacao">Data de Instalação</label>
+            <input type="date" id="dataInstalacao" name="dataInstalacao" required>         
+            <fieldset>
+                <legend>Recursos Úteis</legend>
+
+                <input type="checkbox" id="facilidade" name="recursos" value="facilidade">
+                <label for="facilidade">Facilidade de uso</label>
+
+                <input type="checkbox" id="durabilidade" name="recursos" value="durabilidade">
+                <label for="durabilidade">Durabilidade</label>
+
+                 <input type="checkbox" id="desempenho" name="recursos" value="desempenho">
+                <label for="desempenho">Desempenho</label>
+
+                 <input type="checkbox" id="design" name="recursos" value="design">
+                <label for="design">Design</label>
+                
+                
+            </fieldset>
+            <label for="avaliacao">
+                Avaliação por escrito <span class="opcional">(Opcional)</span>
+            </label>
+            <textarea id="avaliacao" name="avaliacao"></textarea>
+
+            <label for="usuario">
+                Nome de usuário <span class="opcional">(Opcional)</span>
+            </label>
+            <input type="text" id="usuario" name="usuario">
+            <input type="submit" value="Publicar Avaliação">
+            </form>
+
+        </form>
+    </main>
+    <footer>
+          <p>©️ <span id="anoatual"></span> Bruno Matos da Silva - Pará, Brasil</p>
+        <p id="ultimaModificacao"></p>
+    </footer>
+    </footer>
+</body>
+</html>               

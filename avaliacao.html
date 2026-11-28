@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação Enviada</title>
+    <link rel="stylesheet" href="estilos/formulario.css">
+</head>
+<body>
+    <header>
+        <h1>Avaliação do Produto</h1>
+    </header>
+
+    <main>
+        <h2>Obrigado pela sua avaliação!</h2>
+        <p>Sua avaliação foi publicada com sucesso.</p>
+    </main>
+
+   <footer>
+        <p>©️ <span id="anoatual"></span> Bruno Matos da Silva - Pará, Brasil</p>
+        <p id="ultimaModificacao"></p>
+    </footer>
+
+    <script>
+    let contador = Number(localStorage.getItem("contadorAvaliacoes")) || 0;
+
+    contador++;
+
+    localStorage.setItem("contadorAvaliacoes", contador);
+
+    document.querySelector("main").innerHTML +=
+        `<p>Total de avaliações enviadas: ${contador}</p>`;
+</script>
+</body>
+</html>
