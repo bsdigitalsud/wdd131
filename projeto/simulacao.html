@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Simule o pagamento de boletos com cartão de crédito e consulte diferentes opções de parcelamento no Xô Conta.">
+    <title>Simulação | Xô Conta</title>
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <script src="scripts/simulacao.js" defer></script>
+    <script src="scripts/menu.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Xô Conta</h1>
+            <button
+                type="button"
+                id="menu-toggle"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="menu-principal"
+            >
+                ☰
+            </button>
+    
+         <nav id="menu-principal">
+            <a href="index.html">Início</a>
+            <a href="simulacao.html">Simulação</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Simule seu pagamento</h2>
+            <form id="form-simulacao">
+                <label for="valor-boleto">Valor do boleto (R$)</label>
+                <input type="number" id="valor-boleto" name="valor-boleto" min="0.01" step="0.01" required>
+                <label for="parcelas">Quantidade de parcelas</label>
+                <select id="parcelas" name="parcelas" required>
+                    <option value="">Selecione</option>
+                    <option value="1">1x</option>
+                    <option value="2">2x</option>
+                    <option value="3">3x</option>
+                    <option value="4">4x</option>
+                    <option value="5">5x</option>
+                    <option value="6">6x</option>
+                    <option value="7">7x</option>
+                    <option value="8">8x</option>
+                    <option value="9">9x</option>
+                    <option value="10">10x</option>
+                    <option value="11">11x</option>
+                    <option value="12">12x</option>
+                </select>
+
+                <button type="submit">Simular pagamento</button>
+            </form>
+            <div id="resultado"></div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Xô Conta</p>
+        <a href="referencias.html">Referências</a>
+    </footer>
+</body>
+</html>

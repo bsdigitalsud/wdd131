@@ -1,0 +1,414 @@
+
+:root {
+    --cor-principal: #173B67;
+    --cor-secundaria: #20B486;
+    --cor-fundo: #F3F6FA;
+    --cor-texto: #263445;
+    --cor-branca: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+}
+
+/* Cabeçalho e navegação */
+
+header {
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--cor-branca);
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Conteúdo principal */
+
+main {
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 1000px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+p {
+    color: var(--cor-texto);
+    line-height: 1.6;
+    font-size: 16px;
+}
+
+section {
+    padding: 20px;
+    background-color: var(--cor-branca);
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Rodapé */
+
+footer {
+    background-color: var(--cor-secundaria);
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    text-decoration: none;
+    color: var(--cor-branca);
+}
+
+/* Formulário de simulação */
+
+#form-simulacao {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#form-simulacao label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+#form-simulacao input,
+#form-simulacao select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 16px;
+    background-color: var(--cor-branca);
+}
+
+#form-simulacao input:focus,
+#form-simulacao select:focus {
+    outline: 2px solid var(--cor-secundaria);
+    border-color: var(--cor-secundaria);
+}
+
+#form-simulacao button {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-branca);
+    border: none;
+    border-radius: 6px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+#form-simulacao button:hover {
+    opacity: 0.9;
+}
+
+/* Resultado da simulação */
+
+#resultado {
+    max-width: 500px;
+    margin: 20px auto 0;
+}
+
+.cartao-resultado {
+    margin-top: 25px;
+    padding: 25px;
+    background-color: var(--cor-branca);
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
+}
+
+.cartao-resultado h3 {
+    color: var(--cor-principal);
+    margin-top: 0;
+}
+
+.total-simulacao {
+    margin-top: 20px;
+    padding: 18px;
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.total-simulacao strong {
+    font-size: 26px;
+}
+
+.parcela-simulacao {
+    margin-top: 12px;
+    padding: 18px;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-branca);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.parcela-simulacao strong {
+    font-size: 24px;
+}
+
+/* Histórico de simulações */
+
+#historico {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: var(--cor-branca);
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+#historico h3 {
+    color: var(--cor-principal);
+    margin-bottom: 20px;
+}
+
+#historico div {
+    padding: 15px;
+    margin-bottom: 15px;
+    background-color: var(--cor-fundo);
+    border-left: 4px solid var(--cor-secundaria);
+    border-radius: 6px;
+}
+
+#historico p {
+    margin: 8px 0;
+}
+
+#historico hr {
+    border: 0;
+    border-top: 1px solid #DCE3EA;
+}
+
+#limpar-historico {
+    background-color: #D9534F;
+    color: var(--cor-branca);
+    border: none;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+#limpar-historico:hover {
+    opacity: 0.85;
+}
+
+/* Botão da página inicial */
+
+.botao-simulacao {
+    display: inline-block;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-branca);
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.botao-simulacao:hover {
+    opacity: 0.9;
+}
+
+/* Destaque da página inicial */
+
+.destaque-inicio {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 40px;
+}
+
+.texto-destaque h2 {
+    color: var(--cor-principal);
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.texto-destaque p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Imagem da página inicial */
+
+.imagem-destaque {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagem-destaque img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Painel de funcionalidades */
+
+.painel-destaque {
+    width: 100%;
+    margin: 30px 0;
+    padding: 30px;
+    background-color: var(--cor-fundo);
+    border-left: 5px solid var(--cor-secundaria);
+    border-radius: 10px;
+}
+
+.painel-destaque h3 {
+    color: var(--cor-principal);
+    margin-bottom: 25px;
+}
+
+.grade-funcionalidades {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.item-funcionalidade {
+    text-align: center;
+    padding: 20px 15px;
+    background-color: var(--cor-branca);
+    border: 1px solid #DCE3EA;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.item-funcionalidade span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-branca);
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.item-funcionalidade p {
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+/* Responsividade para celulares */
+
+@media (max-width: 640px) {
+
+    .destaque-inicio {
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 25px;
+    }
+
+    .texto-destaque h2 {
+        font-size: 26px;
+    }
+
+    .grade-funcionalidades {
+        grid-template-columns: 1fr;
+    }
+
+    .painel-destaque {
+        padding: 20px;
+    }
+}
+
+
+/* Botão do menu hambúrguer */
+
+#menu-toggle {
+    display: none;
+    background-color: transparent;
+    color: var(--cor-branca);
+    border: 1px solid var(--cor-branca);
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+/* Menu hambúrguer */
+
+header {
+    position: relative;
+}
+
+#menu-toggle {
+    display: none;
+    background-color: transparent;
+    color: var(--cor-branca);
+    border: 1px solid var(--cor-branca);
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Menu em celulares */
+
+@media (max-width: 640px) {
+
+    #menu-toggle {
+        display: block;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+
+    #menu-principal {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        padding-top: 20px;
+    }
+
+    #menu-principal.aberto {
+        display: flex;
+    }
+}
+

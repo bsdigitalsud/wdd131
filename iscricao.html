@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulário de inscrição para o Acampamento dos Jovens.">
+    <title>Inscrição | Acampamento dos Jovens</title>
+    <link rel="stylesheet" href="estilos/inscricao.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="cabecalho">
+            <h1>Acampamento dos Jovens</h1>
+            <p>Preencha o formulário para realizar sua inscrição.</p>
+        </header>
+
+        <form action="https://formsubmit.co/d7a32f6d1ac9a6efbf15fae11abda189" method="POST"></form>
+
+            <input type="hidden" name="_subject" value="Nova inscrição - Acampamento dos Jovens">
+            <input type="hidden" name="_captcha" value="true">
+
+            <h2>Dados do participante</h2>
+
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="Nome do participante" required>
+
+            <label for="nascimento">Data de nascimento</label>
+            <input type="date" id="nascimento" name="Data de nascimento" required>
+
+            <label for="telefone">Telefone</label>
+            <input type="tel" id="telefone" name="Telefone" required>
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="E-mail">
+
+            <label for="cidade">Cidade</label>
+            <input type="text" id="cidade" name="Cidade" required>
+
+            <h2>Responsável legal</h2>
+
+            <label for="responsavel">Nome do responsável</label>
+            <input type="text" id="responsavel" name="Nome do responsável" required>
+
+            <label for="telefone-responsavel">Telefone do responsável</label>
+            <input type="tel" id="telefone-responsavel" name="Telefone do responsável" required>
+
+            <h2>Informações adicionais</h2>
+
+            <label for="alimentacao">Possui alguma restrição alimentar?</label>
+            <textarea id="alimentacao" name="Restrição alimentar" rows="3"></textarea>
+
+            <label for="saude">Existe alguma informação importante para a segurança do participante?</label>
+            <textarea id="saude" name="Informação importante para segurança" rows="4"></textarea>
+
+            <label class="confirmacao">
+                <input type="checkbox" name="Confirmação do responsável" value="Sim" required>
+                Declaro que o responsável legal está ciente e autorizou esta inscrição.
+            </label>
+
+            <p class="privacidade">
+                As informações serão utilizadas exclusivamente para organização
+                e segurança do acampamento. O acesso deve ser restrito aos
+                responsáveis pela organização.
+            </p>
+
+            <button type="submit">Enviar inscrição</button>
+
+        </form>
+
+        <footer>
+            <p>Acampamento dos Jovens</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
